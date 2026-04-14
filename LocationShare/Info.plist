@@ -21,5 +21,19 @@
 			</array>
 		</dict>
 	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
+    
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>This app uses your location to share and log your position while using the app.</string>
+
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>This app needs continuous access to your location to share it in the background.</string>
+
+    <!-- For older iOS versions; harmless on newer ones -->
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>This app needs access to your location even when you are not using the app.</string>
 </dict>
 </plist>

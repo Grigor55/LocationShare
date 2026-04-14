@@ -6,25 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04B62A4A2F8EA45B00EC372C /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 04B62A492F8EA45B00EC372C /* FirebaseFirestore */; };
+		04B62A4C2F8EA47600EC372C /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 04B62A4B2F8EA47600EC372C /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		04622BCE2F8E56F300365372 /* LocationShare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocationShare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04F655282F8E9B4300BC7353 /* LocationShare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LocationShare.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		04622BE02F8E56F400365372 /* Exceptions for "LocationShare" folder in "LocationShare" target */ = {
+		04F6553A2F8E9B4400BC7353 /* Exceptions for "LocationShare" folder in "LocationShare" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 04622BCD2F8E56F300365372 /* LocationShare */;
+			target = 04F655272F8E9B4300BC7353 /* LocationShare */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		04622BD02F8E56F300365372 /* LocationShare */ = {
+		04F6552A2F8E9B4300BC7353 /* LocationShare */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				04622BE02F8E56F400365372 /* Exceptions for "LocationShare" folder in "LocationShare" target */,
+				04F6553A2F8E9B4400BC7353 /* Exceptions for "LocationShare" folder in "LocationShare" target */,
 			);
 			path = LocationShare;
 			sourceTree = "<group>";
@@ -32,28 +37,38 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		04622BCB2F8E56F300365372 /* Frameworks */ = {
+		04F655252F8E9B4300BC7353 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04B62A4C2F8EA47600EC372C /* FirebaseCore in Frameworks */,
+				04B62A4A2F8EA45B00EC372C /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		04622BC52F8E56F300365372 = {
+		04B62A482F8EA45B00EC372C /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				04622BD02F8E56F300365372 /* LocationShare */,
-				04622BCF2F8E56F300365372 /* Products */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		04F6551F2F8E9B4300BC7353 = {
+			isa = PBXGroup;
+			children = (
+				04F6552A2F8E9B4300BC7353 /* LocationShare */,
+				04B62A482F8EA45B00EC372C /* Frameworks */,
+				04F655292F8E9B4300BC7353 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		04622BCF2F8E56F300365372 /* Products */ = {
+		04F655292F8E9B4300BC7353 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				04622BCE2F8E56F300365372 /* LocationShare.app */,
+				04F655282F8E9B4300BC7353 /* LocationShare.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,64 +76,69 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		04622BCD2F8E56F300365372 /* LocationShare */ = {
+		04F655272F8E9B4300BC7353 /* LocationShare */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 04622BE12F8E56F400365372 /* Build configuration list for PBXNativeTarget "LocationShare" */;
+			buildConfigurationList = 04F6553B2F8E9B4400BC7353 /* Build configuration list for PBXNativeTarget "LocationShare" */;
 			buildPhases = (
-				04622BCA2F8E56F300365372 /* Sources */,
-				04622BCB2F8E56F300365372 /* Frameworks */,
-				04622BCC2F8E56F300365372 /* Resources */,
+				04F655242F8E9B4300BC7353 /* Sources */,
+				04F655252F8E9B4300BC7353 /* Frameworks */,
+				04F655262F8E9B4300BC7353 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				04622BD02F8E56F300365372 /* LocationShare */,
+				04F6552A2F8E9B4300BC7353 /* LocationShare */,
 			);
 			name = LocationShare;
 			packageProductDependencies = (
+				04B62A492F8EA45B00EC372C /* FirebaseFirestore */,
+				04B62A4B2F8EA47600EC372C /* FirebaseCore */,
 			);
 			productName = LocationShare;
-			productReference = 04622BCE2F8E56F300365372 /* LocationShare.app */;
+			productReference = 04F655282F8E9B4300BC7353 /* LocationShare.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		04622BC62F8E56F300365372 /* Project object */ = {
+		04F655202F8E9B4300BC7353 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2610;
-				LastUpgradeCheck = 2610;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
 				TargetAttributes = {
-					04622BCD2F8E56F300365372 = {
-						CreatedOnToolsVersion = 26.1;
+					04F655272F8E9B4300BC7353 = {
+						CreatedOnToolsVersion = 26.4;
 					};
 				};
 			};
-			buildConfigurationList = 04622BC92F8E56F300365372 /* Build configuration list for PBXProject "LocationShare" */;
+			buildConfigurationList = 04F655232F8E9B4300BC7353 /* Build configuration list for PBXProject "LocationShare" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 04622BC52F8E56F300365372;
+			mainGroup = 04F6551F2F8E9B4300BC7353;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				04B62A472F8EA44C00EC372C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 04622BCF2F8E56F300365372 /* Products */;
+			productRefGroup = 04F655292F8E9B4300BC7353 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				04622BCD2F8E56F300365372 /* LocationShare */,
+				04F655272F8E9B4300BC7353 /* LocationShare */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		04622BCC2F8E56F300365372 /* Resources */ = {
+		04F655262F8E9B4300BC7353 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -128,7 +148,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		04622BCA2F8E56F300365372 /* Sources */ = {
+		04F655242F8E9B4300BC7353 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -138,7 +158,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		04622BE22F8E56F400365372 /* Debug */ = {
+		04F6553C2F8E9B4400BC7353 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -153,6 +173,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -170,7 +191,7 @@
 			};
 			name = Debug;
 		};
-		04622BE32F8E56F400365372 /* Release */ = {
+		04F6553D2F8E9B4400BC7353 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -185,6 +206,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -202,7 +224,7 @@
 			};
 			name = Release;
 		};
-		04622BE42F8E56F400365372 /* Debug */ = {
+		04F6553E2F8E9B4400BC7353 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -237,7 +259,6 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 9M64Z29D8M;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -255,7 +276,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -266,7 +287,7 @@
 			};
 			name = Debug;
 		};
-		04622BE52F8E56F400365372 /* Release */ = {
+		04F6553F2F8E9B4400BC7353 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -301,7 +322,6 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 9M64Z29D8M;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -313,7 +333,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -326,25 +346,49 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		04622BC92F8E56F300365372 /* Build configuration list for PBXProject "LocationShare" */ = {
+		04F655232F8E9B4300BC7353 /* Build configuration list for PBXProject "LocationShare" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				04622BE42F8E56F400365372 /* Debug */,
-				04622BE52F8E56F400365372 /* Release */,
+				04F6553E2F8E9B4400BC7353 /* Debug */,
+				04F6553F2F8E9B4400BC7353 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		04622BE12F8E56F400365372 /* Build configuration list for PBXNativeTarget "LocationShare" */ = {
+		04F6553B2F8E9B4400BC7353 /* Build configuration list for PBXNativeTarget "LocationShare" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				04622BE22F8E56F400365372 /* Debug */,
-				04622BE32F8E56F400365372 /* Release */,
+				04F6553C2F8E9B4400BC7353 /* Debug */,
+				04F6553D2F8E9B4400BC7353 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		04B62A472F8EA44C00EC372C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		04B62A492F8EA45B00EC372C /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 04B62A472F8EA44C00EC372C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		04B62A4B2F8EA47600EC372C /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 04B62A472F8EA44C00EC372C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 04622BC62F8E56F300365372 /* Project object */;
+	rootObject = 04F655202F8E9B4300BC7353 /* Project object */;
 }
